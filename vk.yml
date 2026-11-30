@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-30 21:46">
+<yml_catalog date="2026-11-30 23:55">
   <shop>
     <name>Sneaker Flow</name>
     <company>Sneaker Flow</company>
@@ -18281,6 +18281,7 @@
       <price>4590</price>
       <currencyId>RUR</currencyId>
       <categoryId>1</categoryId>
+      <url>https://www.avito.ru/moskva/odezhda_obuv_aksessuary/krossovki_merrell_moab_speed_2_gtx_serye_41-46_8517098868</url>
       <picture>https://oscarkano.github.io/shop/img/1157_1.jpg</picture>
       <picture>https://oscarkano.github.io/shop/img/1157_2.jpg</picture>
       <picture>https://oscarkano.github.io/shop/img/1157_3.jpg</picture>
