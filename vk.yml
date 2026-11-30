@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-30 09:05">
+<yml_catalog date="2026-11-30 11:05">
   <shop>
     <name>Sneaker Flow</name>
     <company>Sneaker Flow</company>
@@ -5528,7 +5528,6 @@
 📏 Размеры:
 42 — 26.5 см
 44 — 28 см
-45 — 29 см
 46 — 29.5 см
 Уточните размер — напишите длину стельки в сантиметрах.
 
@@ -17830,6 +17829,7 @@
       <price>5090</price>
       <currencyId>RUR</currencyId>
       <categoryId>2</categoryId>
+      <url>https://www.avito.ru/moskva/odezhda_obuv_aksessuary/botinki_the_north_face_nuptse_molochnye_8464105486</url>
       <picture>https://oscarkano.github.io/shop/img/1100_1.jpg</picture>
       <picture>https://oscarkano.github.io/shop/img/1100_2.jpg</picture>
       <picture>https://oscarkano.github.io/shop/img/1100_3.jpg</picture>
@@ -19370,6 +19370,7 @@
       <price>5390</price>
       <currencyId>RUR</currencyId>
       <categoryId>1</categoryId>
+      <url>https://www.avito.ru/moskva/odezhda_obuv_aksessuary/krossovki_salomon_x_margiela_zimnie_bezhevye_8487578574</url>
       <picture>https://oscarkano.github.io/shop/img/1218_1.jpg</picture>
       <picture>https://oscarkano.github.io/shop/img/1218_2.jpg</picture>
       <picture>https://oscarkano.github.io/shop/img/1218_3.jpg</picture>
@@ -21861,7 +21862,7 @@
       <price>5090</price>
       <currencyId>RUR</currencyId>
       <categoryId>1</categoryId>
-      <url>https://www.avito.ru/moskva/odezhda_obuv_aksessuary/botinki_nike_acg_air_zoom_gaiadome_zelenye_43-47_8455449728</url>
+      <url>https://www.avito.ru/moskva/odezhda_obuv_aksessuary/botinki_nike_acg_air_zoom_gaiadome_zelenye_43-44_8455449728</url>
       <picture>https://oscarkano.github.io/shop/img/1360_1.jpg</picture>
       <picture>https://oscarkano.github.io/shop/img/1360_2.jpg</picture>
       <picture>https://oscarkano.github.io/shop/img/1360_3.jpg</picture>
