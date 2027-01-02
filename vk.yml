@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2027-01-02 11:45">
+<yml_catalog date="2027-01-02 13:45">
   <shop>
     <name>Sneaker Flow</name>
     <company>Sneaker Flow</company>
@@ -19456,7 +19456,6 @@
       <price>4190</price>
       <currencyId>RUR</currencyId>
       <categoryId>1</categoryId>
-      <url>https://www.avito.ru/moskva/odezhda_obuv_aksessuary/krossovki_reebok_gore-tex_chernye_zimnie_41-45_8398734924</url>
       <picture>https://oscarkano.github.io/shop/img/1228_1.jpg</picture>
       <picture>https://oscarkano.github.io/shop/img/1228_2.jpg</picture>
       <picture>https://oscarkano.github.io/shop/img/1228_3.jpg</picture>
